@@ -231,7 +231,7 @@ public class CrptApi {
     public enum ApiErrorCode {
         FIELD_NOT_FILLED("01", "Не заполнено поле"),
         INVALID_FORMAT("03", "Недопустимый формат значения"),
-        VALUE_NOT_FOUND("06", "Значение не найдено в БД"),
+        VALUE_NOT_FOUND("06", "Значение не найдено в БД");
         // Добавить остальные коды из документации (стр. 150–155)
 
         private final String code;
